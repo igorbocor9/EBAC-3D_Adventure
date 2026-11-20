@@ -49,7 +49,6 @@ public class Player : Singleton<Player>//, IDamageable
 
     private void Start()
     {
-        animator.SetTrigger("idle");
         OnValidate();
 
         healthBase.OnDamage += Damage;
