@@ -1,1 +1,1 @@
-{"lastLevel":2,"playerName":"igor"}
+{"lastLevel":1,"playerName":"igor"}
