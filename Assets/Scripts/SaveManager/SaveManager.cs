@@ -54,10 +54,17 @@ public class SaveManager : Singleton<SaveManager>
         Save();
     }
 
+    public void SaveCheckpoint()
+    {
+        _saveSetup.checkpoint = CheckpointManager.Instance.lastCheckpointKey;
+        Save();
+    }
+
     public void SaveLastLevel(int level)
     {
         _saveSetup.lastLevel = level;
         SaveItems();
+        SaveCheckpoint();
         Save();
     }
     #endregion
@@ -104,5 +111,7 @@ public class SaveSetup
     public int lastLevel;
     public float coins;
     public float health;
+    public float checkpoint;
+
     public string playerName;
 }

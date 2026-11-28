@@ -1,1 +1,1 @@
-{"lastLevel":1,"coins":6.0,"health":1.0,"playerName":"igor"}
+{"lastLevel":1,"coins":2.0,"health":0.0,"checkpoint":2.0,"playerName":"igor"}

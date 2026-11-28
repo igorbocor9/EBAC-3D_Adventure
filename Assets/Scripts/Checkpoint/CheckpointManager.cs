@@ -14,6 +14,18 @@ public class CheckpointManager : Singleton<CheckpointManager>
         return lastCheckpointKey > 0;
     }
 
+    private void LoadCheckpointFromSave()
+    {
+        SaveCheckpoint((int)SaveManager.Instance.setup.checkpoint);
+    }
+
+    protected override void Awake()
+    {
+        base.Awake();
+        lastCheckpointKey = 0;
+        LoadCheckpointFromSave();
+    }
+
     public void SaveCheckpoint(int key)
     {
         if (key > lastCheckpointKey)

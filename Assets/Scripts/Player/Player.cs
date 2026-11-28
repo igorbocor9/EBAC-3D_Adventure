@@ -49,6 +49,7 @@ public class Player : Singleton<Player>//, IDamageable
 
     private void Start()
     {
+        Respawn();
         OnValidate();
 
         healthBase.OnDamage += Damage;
