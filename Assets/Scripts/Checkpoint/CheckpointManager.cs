@@ -9,6 +9,8 @@ public class CheckpointManager : Singleton<CheckpointManager>
 
     public List<CheckpointBase> checkpoints;
 
+    public int currentLevel = 1;
+
     public bool HasCheckpoint()
     {
         return lastCheckpointKey > 0;
@@ -16,13 +18,12 @@ public class CheckpointManager : Singleton<CheckpointManager>
 
     private void LoadCheckpointFromSave()
     {
-        SaveCheckpoint((int)SaveManager.Instance.setup.checkpoint);
+        lastCheckpointKey = (int)SaveManager.Instance.setup.checkpoint;
     }
 
     protected override void Awake()
     {
         base.Awake();
-        lastCheckpointKey = 0;
         LoadCheckpointFromSave();
     }
 
@@ -31,6 +32,7 @@ public class CheckpointManager : Singleton<CheckpointManager>
         if (key > lastCheckpointKey)
         {
             lastCheckpointKey = key;
+            SaveManager.Instance.SaveLastLevel(currentLevel);
         }
     }
 

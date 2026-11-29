@@ -49,11 +49,11 @@ public class Player : Singleton<Player>//, IDamageable
 
     private void Start()
     {
-        Respawn();
         OnValidate();
 
         healthBase.OnDamage += Damage;
         healthBase.OnKill += OnKill;
+        Respawn();
     }
 
     private void OnKill(HealthBase h)
