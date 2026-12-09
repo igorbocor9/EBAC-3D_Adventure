@@ -46,8 +46,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e80d8c1a4fbaeee4797553acdc79829c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemCollectableBase
+  sfxType: 1
   itemType: 1
   compareTag: Player
+  collider: {fileID: 0}
   particleSystem: {fileID: 0}
   timeToHide: 3
   graphicItem: {fileID: 1810383290056428676}

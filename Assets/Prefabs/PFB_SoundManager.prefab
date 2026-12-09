@@ -51,5 +51,7 @@ MonoBehaviour:
     audioClip: {fileID: 8300000, guid: 510c33ca580a3c24ab2f050263ad4011, type: 3}
   - musicType: 2
     audioClip: {fileID: 8300000, guid: 4cb1cedef0c7ff146a3173d6e0c8f1db, type: 3}
-  sfxSetups: []
+  sfxSetups:
+  - sfxType: 1
+    audioClip: {fileID: 8300000, guid: 88d30c9c845d25f499caa621c4205056, type: 3}
   musicSource: {fileID: 0}

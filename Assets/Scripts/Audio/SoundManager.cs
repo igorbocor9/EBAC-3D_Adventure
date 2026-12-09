@@ -1,8 +1,9 @@
 using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
+using Core.Singleton;
 
-public class SoundManager : MonoBehaviour
+public class SoundManager : Singleton<SoundManager>
 {
     public List<MusicSetup> musicSetups;
     public List<SFXSetup> sfxSetups;
@@ -43,6 +44,7 @@ public class MusicSetup
 
 public enum SFXType
 {
+    NONE,
     TYPE_01,
     TYPE_02,
     TYPE_03
