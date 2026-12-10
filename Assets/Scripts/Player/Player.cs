@@ -89,7 +89,7 @@ public class Player : Singleton<Player>//, IDamageable
         //Damage(damage);
     }
     
-    void Update()
+    private void Update()
     {
         
         if (characterController.enabled)
@@ -100,6 +100,20 @@ public class Player : Singleton<Player>//, IDamageable
 
             characterController.Move(MoveDirection * speed * Time.deltaTime);
         }
+
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            StopGame();
+        }
+    }
+
+    public void StopGame()
+    {
+        #if UNITY_EDITOR
+            UnityEditor.EditorApplication.isPlaying = false;
+        #else
+            Application.Quit();
+        #endif
     }
 
     private void Walk()

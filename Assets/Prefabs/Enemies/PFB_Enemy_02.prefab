@@ -862,6 +862,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlashColor
   meshRenderer: {fileID: 5808835287141114464}
+  skinnedMeshRenderer: {fileID: 0}
   color: {r: 1, g: 0, b: 0, a: 1}
   duration: 0.1
 --- !u!1 &6170506058362747643
@@ -6033,14 +6034,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a40388859ab11754a9ad0800106e6a32, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy.EnemyBase
+  sfxType: 3
   collider: {fileID: 1774780488252556999}
   flashColor: {fileID: 4549105118007326264}
   particleSystem: {fileID: 8727215555046405426}
   startLife: 20
+  lookAtPlayer: 0
   _currentLife: 0
   _animationBase: {fileID: 6867645152266937544}
   startAnimationDuration: 0.2
   startAnimationEase: 27
+  onKillEvent:
+    m_PersistentCalls:
+      m_Calls: []
   startWithBornAnimation: 1
 --- !u!65 &1774780488252556999
 BoxCollider:

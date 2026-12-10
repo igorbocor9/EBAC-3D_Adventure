@@ -4,6 +4,7 @@ using System.Collections.Generic;
 
 public class CheckpointBase : MonoBehaviour
 {
+    public SFXType sfxType;
     public MeshRenderer meshRenderer;
 
     public int Key = 01;
@@ -20,8 +21,14 @@ public class CheckpointBase : MonoBehaviour
 
     private void CheckCheckpoint()
     {
+        PlaySFX();
         TurnItOn();
         SaveCheckpoint();
+    }
+
+    private void PlaySFX()
+    {
+        SFXPool.Instance.Play(sfxType);
     }
 
     [NaughtyAttributes.Button("Check Checkpoint")]
@@ -38,10 +45,6 @@ public class CheckpointBase : MonoBehaviour
 
     private void SaveCheckpoint()
     {
-        /*if (PlayerPrefs.GetInt(checkpointKey, 0) > Key)
-        {
-            PlayerPrefs.SetInt(checkpointKey, Key);
-        }*/
 
         CheckpointManager.Instance.SaveCheckpoint(Key);
 

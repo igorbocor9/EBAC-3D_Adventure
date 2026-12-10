@@ -161,6 +161,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlashColor
   meshRenderer: {fileID: 1844563639346333450}
+  skinnedMeshRenderer: {fileID: 0}
   color: {r: 1, g: 0, b: 0, a: 1}
   duration: 0.1
 --- !u!1 &832108896777783534
@@ -5423,14 +5424,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5bf42f99a31ba834db42413f8fef9073, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy.EnemyWalk
+  sfxType: 3
   collider: {fileID: 5883211029710463917}
   flashColor: {fileID: 8513420888000369490}
   particleSystem: {fileID: 3465898692279930968}
   startLife: 10
+  lookAtPlayer: 0
   _currentLife: 0
   _animationBase: {fileID: 1606328010327589282}
   startAnimationDuration: 0.2
   startAnimationEase: 27
+  onKillEvent:
+    m_PersistentCalls:
+      m_Calls: []
   startWithBornAnimation: 1
   waypoints:
   - {fileID: 0}

@@ -9,6 +9,7 @@ namespace Enemy
 {
     public class EnemyBase : MonoBehaviour, IDamageable
     {
+        public SFXType sfxType;
         public Collider collider;
         public FlashColor flashColor;
         public ParticleSystem particleSystem;
@@ -91,8 +92,14 @@ namespace Enemy
             OnDamage(damage);
         }
 
+        private void PlaySFX()
+        {
+            SFXPool.Instance.Play(sfxType);
+        }
+
         public void Damage(float damage, Vector3 dir)
         {
+            PlaySFX();
             OnDamage(damage);
             transform.DOMove(transform.position - dir, .1f).SetEase(Ease.OutBack);
         }

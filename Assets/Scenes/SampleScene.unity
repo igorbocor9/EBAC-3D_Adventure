@@ -7204,6 +7204,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cc2672f269d9a1046aad301eea4161b6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointBase
+  sfxType: 2
   meshRenderer: {fileID: 1056699326}
   Key: 1
 --- !u!4 &998830841
@@ -20064,6 +20065,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cc2672f269d9a1046aad301eea4161b6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CheckpointBase
+  sfxType: 2
   meshRenderer: {fileID: 919895782}
   Key: 2
 --- !u!4 &1941606984
@@ -20758,6 +20760,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8540099d117de6c4c9f0a14c81192121, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy.EnemyShoot
+  sfxType: 0
   collider: {fileID: 4506997816361438753}
   flashColor: {fileID: 8626595869692163414}
   particleSystem: {fileID: 3570004796832970332}
@@ -20893,6 +20896,26 @@ PrefabInstance:
       propertyPath: musicSource
       value: 
       objectReference: {fileID: 91814432}
+    - target: {fileID: 9032003977006909002, guid: 2228e38da5f2d8c4d8fec031f4f85330, type: 3}
+      propertyPath: sfxSetups.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 9032003977006909002, guid: 2228e38da5f2d8c4d8fec031f4f85330, type: 3}
+      propertyPath: sfxSetups.Array.data[1].sfxType
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 9032003977006909002, guid: 2228e38da5f2d8c4d8fec031f4f85330, type: 3}
+      propertyPath: sfxSetups.Array.data[2].sfxType
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 9032003977006909002, guid: 2228e38da5f2d8c4d8fec031f4f85330, type: 3}
+      propertyPath: sfxSetups.Array.data[1].audioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 45915e5ede7ad484281f6b42089696b7, type: 3}
+    - target: {fileID: 9032003977006909002, guid: 2228e38da5f2d8c4d8fec031f4f85330, type: 3}
+      propertyPath: sfxSetups.Array.data[2].audioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 5fd42ba61faaf7d458248672433f5092, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

@@ -6036,14 +6036,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5bf42f99a31ba834db42413f8fef9073, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy.EnemyWalk
-  collider: {fileID: 0}
+  sfxType: 3
+  collider: {fileID: 8842710153153094553}
   flashColor: {fileID: 2441642067057483900}
   particleSystem: {fileID: 2330829879610906716}
   startLife: 10
+  lookAtPlayer: 0
   _currentLife: 0
   _animationBase: {fileID: 5957826801612090188}
   startAnimationDuration: 0.2
   startAnimationEase: 27
+  onKillEvent:
+    m_PersistentCalls:
+      m_Calls: []
   startWithBornAnimation: 1
   waypoints:
   - {fileID: 0}
