@@ -2,10 +2,12 @@ using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
 using Core.Singleton;
+using UnityEngine.Audio;
 
 public class SFXPool : Singleton<SFXPool>
 {
     private List<AudioSource> _audioSourceList;
+    public AudioMixerGroup sfxMixerGroup;
 
     public int poolSize = 10;
 
@@ -31,6 +33,7 @@ public class SFXPool : Singleton<SFXPool>
         GameObject go = new GameObject("SFX_Pool");
         go.transform.SetParent(gameObject.transform);
         _audioSourceList.Add(go.AddComponent<AudioSource>());
+        go.GetComponent<AudioSource>().outputAudioMixerGroup = sfxMixerGroup;
     }
 
     public void Play(SFXType sfxType)
